@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+
+# Build output
+build/
+
+# Credentials — never commit
+*.csv
+*.pem
+*.key
+.aws/
+.env
+build/
