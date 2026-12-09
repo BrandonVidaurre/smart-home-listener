@@ -21,4 +21,4 @@ build/
 build/
 certs/
 *.key
-*.crt
+*.crt*.wav
