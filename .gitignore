@@ -24,3 +24,4 @@ certs/
 *.crt
 *.wav
 secrets.h
+*.zip
